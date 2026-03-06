@@ -56,4 +56,43 @@ SOTA | ViT (Dehazing) | Vision Transformers for Single Image Dehazing (DehazeFor
 SOTA | Difusão (Restauração) | Palette: Image-to-Image Diffusion Models (Saharia et al.) | 2022 | Mostra como usar modelos de difusão não apenas para gerar imagens do zero, mas para tarefas como colorização e restauração (condicionamento).
 SOTA | Difusão (Restauração) | DiffIR: Efficient Diffusion Model for Image Restoration (Xia et al.) | 2023/24 | Uma abordagem mais recente para tornar a difusão mais rápida e eficiente computacionalmente para restauração de imagens.
 
+Título | Ano | Técnica / Método | Relevância | Link / Referência
+-- | -- | -- | -- | --
+PEDNet: Physics-guided Encoder–Decoder Network for Image Dehazing | 2025 | CNN + ASM físico | Trabalho mais recente integrando ASM diretamente | (library.imaging.org)
+Wavelet-based Diffusion Transformer for Image Dehazing | 2026 | Diffusion + Transformer | Estado da arte em difusão + detalhes | (ScienceDirect)
+Distilled Pooling Transformer Encoder for Efficient Realistic Image Dehazing | 2024 | Transformadores ViT com distilação | Transformers eficientes | (arXiv)
+Dehaze-Attention: Multi-Scale Attention Dehazing | 2025 | Attn + multi-escala | Fortemente baseado em atenção | (Nature)
+Remote sensing image dehazing using wavelet-based GAN | 2025 | GAN + wavelet | Aplicações remotas / GANs | (Nature)
+U-Net-Like Spiking Neural Networks for Single Image Dehazing | 2025 | SNN + U-Net | Estrutura alternativa eficiente | (arXiv)
+Comprehensive Survey on Deep Learning based Image Dehazing | 2024 | Survey / categorização | Revisão detalhada | (ScienceDirect)
+Review of Diffusion Models for Image Restoration (incl. dehazing) | 2025 | Diffusion generative models | Panorama SOTA | (MDPI)
+Low-Light Gamma Learning + Attention Networks | 2025 | Gamma learning + deep nets | Relevante para correção de luminância | (arXiv)
+Adaptive Gamma Correction Deep Model (DLAGC) | 2025 | Gamma-based enhancement | Aplicação a qualidade de imagem | (Jisem Journal)
+
+</body></html><!--EndFragment-->
+</body>
+</html>| **Título**                                                                       | **Ano** | **Técnica / Método**               | **Relevância**                                   | **Link / Referência**      |
+| -------------------------------------------------------------------------------- | ------- | ---------------------------------- | ------------------------------------------------ | -------------------------- |
+| **PEDNet: Physics-guided Encoder–Decoder Network for Image Dehazing**            | 2025    | CNN + ASM físico                   | Trabalho mais recente integrando ASM diretamente | ([[library.imaging.org](https://library.imaging.org/jist/articles/69/6?utm_source=chatgpt.com)][1]) |
+| **Wavelet-based Diffusion Transformer for Image Dehazing**                       | 2026    | Diffusion + Transformer            | Estado da arte em difusão + detalhes             | ([[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167865526000243?utm_source=chatgpt.com)][2])       |
+| **Distilled Pooling Transformer Encoder for Efficient Realistic Image Dehazing** | 2024    | Transformadores ViT com distilação | Transformers eficientes                          | ([[arXiv](https://arxiv.org/abs/2412.14220?utm_source=chatgpt.com)][3])               |
+| **Dehaze-Attention: Multi-Scale Attention Dehazing**                             | 2025    | Attn + multi-escala                | Fortemente baseado em atenção                    | ([[Nature](https://www.nature.com/articles/s41598-025-27959-x?utm_source=chatgpt.com)][4])              |
+| **Remote sensing image dehazing using wavelet-based GAN**                        | 2025    | GAN + wavelet                      | Aplicações remotas / GANs                        | ([[Nature](https://www.nature.com/articles/s41598-025-87240-z?utm_source=chatgpt.com)][5])              |
+| **U-Net-Like Spiking Neural Networks for Single Image Dehazing**                 | 2025    | SNN + U-Net                        | Estrutura alternativa eficiente                  | ([[arXiv](https://arxiv.org/abs/2512.23950?utm_source=chatgpt.com)][6])               |
+| **Comprehensive Survey on Deep Learning based Image Dehazing**                   | 2024    | Survey / categorização             | Revisão detalhada                                | ([[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0925231224013535?utm_source=chatgpt.com)][7])       |
+| **Review of Diffusion Models for Image Restoration (incl. dehazing)**            | 2025    | Diffusion generative models        | Panorama SOTA                                    | ([[MDPI](https://www.mdpi.com/2227-7390/13/13/2079?utm_source=chatgpt.com)][8])                |
+| **Low-Light Gamma Learning + Attention Networks**                                | 2025    | Gamma learning + deep nets         | Relevante para correção de luminância            | ([[arXiv](https://arxiv.org/abs/2510.22547?utm_source=chatgpt.com)][9])               |
+| **Adaptive Gamma Correction Deep Model (DLAGC)**                                 | 2025    | Gamma-based enhancement            | Aplicação a qualidade de imagem                  | ([[Jisem Journal](https://jisem-journal.com/index.php/journal/article/view/6610?utm_source=chatgpt.com)][10])      |
+
+[1]: https://library.imaging.org/jist/articles/69/6?utm_source=chatgpt.com "IS&T | Library"
+[2]: https://www.sciencedirect.com/science/article/pii/S0167865526000243?utm_source=chatgpt.com "Wavelet-based diffusion transformer for image dehazing - ScienceDirect"
+[3]: https://arxiv.org/abs/2412.14220?utm_source=chatgpt.com "Distilled Pooling Transformer Encoder for Efficient Realistic Image Dehazing"
+[4]: https://www.nature.com/articles/s41598-025-27959-x?utm_source=chatgpt.com "Dehaze-attention: enhancing image dehazing with a multi-scale, attention-based deep learning framework | Scientific Reports"
+[5]: https://www.nature.com/articles/s41598-025-87240-z?utm_source=chatgpt.com "Remote sensing image dehazing using a wavelet-based generative adversarial networks | Scientific Reports"
+[6]: https://arxiv.org/abs/2512.23950?utm_source=chatgpt.com "U-Net-Like Spiking Neural Networks for Single Image Dehazing"
+[7]: https://www.sciencedirect.com/science/article/pii/S0925231224013535?utm_source=chatgpt.com "A comprehensive qualitative and quantitative survey on image dehazing based on deep neural networks - ScienceDirect"
+[8]: https://www.mdpi.com/2227-7390/13/13/2079?utm_source=chatgpt.com "A Comprehensive Review of Image Restoration Research ..."
+[9]: https://arxiv.org/abs/2510.22547?utm_source=chatgpt.com "Low-Light Image Enhancement Using Gamma Learning And Attention-Enabled Encoder-Decoder Networks"
+[10]: https://jisem-journal.com/index.php/journal/article/view/6610?utm_source=chatgpt.com "Fusion Deep Learning with Adaptive Gamma Correction (DLAGC) to ..."
+
 
