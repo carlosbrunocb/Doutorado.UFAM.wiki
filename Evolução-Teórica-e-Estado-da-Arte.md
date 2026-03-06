@@ -69,9 +69,9 @@ Review of Diffusion Models for Image Restoration (incl. dehazing) | 2025 | Diffu
 Low-Light Gamma Learning + Attention Networks | 2025 | Gamma learning + deep nets | Relevante para correção de luminância | (arXiv)
 Adaptive Gamma Correction Deep Model (DLAGC) | 2025 | Gamma-based enhancement | Aplicação a qualidade de imagem | (Jisem Journal)
 
-</body></html><!--EndFragment-->
-</body>
-</html>| **Título**                                                                       | **Ano** | **Técnica / Método**               | **Relevância**                                   | **Link / Referência**      |
+## Tabela de artigos atuais sobre Dehazing
+
+| **Título**                                                                       | **Ano** | **Técnica / Método**               | **Relevância**                                   | **Link / Referência**      |
 | -------------------------------------------------------------------------------- | ------- | ---------------------------------- | ------------------------------------------------ | -------------------------- |
 | **PEDNet: Physics-guided Encoder–Decoder Network for Image Dehazing**            | 2025    | CNN + ASM físico                   | Trabalho mais recente integrando ASM diretamente | ([[library.imaging.org](https://library.imaging.org/jist/articles/69/6?utm_source=chatgpt.com)][1]) |
 | **Wavelet-based Diffusion Transformer for Image Dehazing**                       | 2026    | Diffusion + Transformer            | Estado da arte em difusão + detalhes             | ([[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167865526000243?utm_source=chatgpt.com)][2])       |
