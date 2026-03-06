@@ -41,3 +41,19 @@ Adaptados do processamento de linguagem, os ViTs dividem a imagem em patches e u
 
 São os modelos generativos de maior destaque hoje (superando as GANs). Eles operam adicionando ruído gradativamente à imagem e treinando uma rede para reverter esse processo (remoção de ruído passo a passo).
 Para dehazing, utiliza-se a Difusão Condicionada (ex: Palette, DiffIR): a rede aprende a remover o ruído e gerar uma imagem hiper-realista e detalhada, sendo guiada (condicionada) pela imagem original embaçada. Essa técnica (que injeta ruídos no processo de aprendizado) é o que há de mais moderno para recuperação de alta frequência e texturas.
+
+***
+
+# Tabela de Artigos Fundamentais e SOTA
+
+Categoria | Técnica | Título do Artigo | Ano | Por que ler?
+-- | -- | -- | -- | --
+Base | Difusão | Denoising Diffusion Probabilistic Models (DDPM) (Ho et al.) | 2020 | É a base matemática de todos os modelos de difusão modernos.
+Base | ViT | An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (Dosovitskiy et al.) | 2020 | O artigo original que introduziu os Transformers para processamento de imagens.
+SOTA | ViT | Swin Transformer: Hierarchical Vision Transformer using Shifted Windows (Liu et al.) | 2021 | Resolve problemas computacionais do ViT original, sendo a espinha dorsal de muitas redes de restauração hoje.
+SOTA | ViT (Restauração) | Restormer: Efficient Transformer for High-Resolution Image Restoration (Zamir et al.) | 2022 | Um marco na restauração de imagens (incluindo dehazing). Adaptou o Transformer para lidar com imagens de alta resolução de forma eficiente.
+SOTA | ViT (Dehazing) | Vision Transformers for Single Image Dehazing (DehazeFormer) (Song et al.) | 2023 | Arquitetura focada especificamente no seu tema, melhorando as métricas normais de ViTs aplicadas a névoa.
+SOTA | Difusão (Restauração) | Palette: Image-to-Image Diffusion Models (Saharia et al.) | 2022 | Mostra como usar modelos de difusão não apenas para gerar imagens do zero, mas para tarefas como colorização e restauração (condicionamento).
+SOTA | Difusão (Restauração) | DiffIR: Efficient Diffusion Model for Image Restoration (Xia et al.) | 2023/24 | Uma abordagem mais recente para tornar a difusão mais rápida e eficiente computacionalmente para restauração de imagens.
+
+
